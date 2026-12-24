@@ -11,8 +11,8 @@ android {
         applicationId "com.dragony.sutakibi"
         minSdk 26
         targetSdk 34
-        versionCode 1
-        versionName "1.0"
+        versionCode 2
+        versionName "1.1"
     }
 
     // Her derlemede aynı imza: güncellemeyi kurarken eski sürümü silmek gerekmez
